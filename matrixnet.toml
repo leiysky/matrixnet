@@ -1,0 +1,22 @@
+# matrixnet network presets (matches built-in defaults; edit or add profiles as needed)
+
+[profiles.loopback]
+description = "Unconstrained namespace baseline (no injected RTT or rate cap)"
+rtt = "0ms"
+rate = "unlimited"
+mtu = 1500
+limit = 20000
+
+[profiles.lan]
+description = "Same datacenter / same AZ (0.5 ms RTT, 10 Gbps)"
+rtt = "0.5ms"
+rate = "10gbit"
+mtu = 1500
+limit = 20000
+
+[profiles.cross-az]
+description = "Cross-AZ or constrained link (2 ms RTT, 1 Gbps)"
+rtt = "2ms"
+rate = "1gbit"
+mtu = 1500
+limit = 20000
